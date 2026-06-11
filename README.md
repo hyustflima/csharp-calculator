@@ -48,3 +48,37 @@ Clone o repositório:
 
 git clone https://github.com/hyustflima/csharp-calculator.git
 
+```
+
+
+
+Entre na pasta do projeto:
+
+
+
+```bash
+
+cd csharp-calculator
+
+```
+
+
+
+Execute:
+
+
+
+```bash
+
+dotnet run
+
+```
+
+
+
+\## Objetivo do projeto
+
+
+
+Este projeto faz parte dos meus estudos em C# e tem como objetivo praticar fundamentos da linguagem, lógica de programação e organização de código.
+
